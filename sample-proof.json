@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "batch": {
+    "batch_id": 4,
+    "entry_count": 1,
+    "merkle_root": "65871582d2483d11c64401d378b4eac3f4d887659cee78b006943f2576437880",
+    "chain": "base-pending",
+    "tx_hash": null,
+    "calldata_hex": "0x4b494c4c424f545f5345414c5f56313a36353837313538326432343833643131633634343031643337386234656163336634643838373635396365653738623030363934336632353736343337383830",
+    "anchored_at": "2026-12-28 18:05:03.673591+00"
+  },
+  "entry": {
+    "id": 2547,
+    "stream": "killbot_live",
+    "source_kind": "lean_copier_trade",
+    "source_ref_id": "6729",
+    "decided_ms": 1798480601823,
+    "payload": {
+      "side": "BUY",
+      "leader": "0x047f3853",
+      "status": "open",
+      "symbol": "VVVUSDT",
+      "net_usd": null,
+      "exit_price": null,
+      "entry_price": 35.237,
+      "close_reason": null,
+      "notional_usd": 11.6282
+    },
+    "payload_sha256": "730561ed08f971b27b33b3d1ce71a72567ed7366756f4b0ce1bbc147d2558304",
+    "prev_hash": "1135d7e35bc07c9cd7a4b15cdbcfcb99951ef86b5d5aa45838f64dd67b53b205",
+    "entry_hash": "65871582d2483d11c64401d378b4eac3f4d887659cee78b006943f2576437880"
+  },
+  "leaf_index": 0,
+  "merkle_path": []
+}

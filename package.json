@@ -1,0 +1,22 @@
+{
+  "name": "killbot-seal-verifier",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Zero-dependency offline SHA-256 Merkle proof verifier (Python + Node/WebCrypto) for Killbot Seal",
+  "homepage": "https://killbot.cash/seal",
+  "repository": "https://github.com/avelikiy/killbot-seal-verifier",
+  "main": "./verify_seal_proof.mjs",
+  "exports": {
+    ".": "./verify_seal_proof.mjs"
+  },
+  "bin": {
+    "killbot-seal-verify": "./verify_seal_proof.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
